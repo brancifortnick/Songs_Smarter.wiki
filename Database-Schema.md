@@ -16,31 +16,19 @@
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | INTEGER   | NOT NULL, PRIMARY KEY |
-| userId      | INTEGER   | NOT NULL              |
-| songId      | STRING    | NOT NULL              |
+| userId      | INTEGER   | NOT NULL, FOREIGN KEY |
+| songId      | STRING    | NOT NULL, FOREIGN KEY |
 | body        | TEXT      | NOT NULL              |
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
 
 * comments.userId references songs.id
 
-# myStems
-| Column Name | Data Type | Details               |
-|-------------|-----------|-----------------------|
-| id          | INTEGER   | NOT NULL, PRIMARY KEY |
-| songId      | INTEGER   | NOT NULL              |
-| title       | STRING    | NOT NULL              | 
-| imageUrl    | STRING    | NOT NULL              |
-| created_at  | DATETIME  | NOT NULL              |
-| updated_at  | DATETIME  | NOT NULL              |
-
-* myStems.id references songs.myStemsId
-
 # songs
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | INTEGER   | NOT NULL, PRIMARY KEY |
-| userId      | INTEGER   | NOT NULL              |
+| userId      | INTEGER   | NOT NULL, FOREIGN KEY |
 | myStemsId   | INTEGER   | NOT NULL              |
 | url         | STRING    | NOT NULL              |
 | title       | STRING    | NOT NULL              |
@@ -49,3 +37,15 @@
 
 * songs.userId references users.id
 * songs.id references comments.userId
+
+# My Stem
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | INTEGER   | NOT NULL, PRIMARY KEY |
+| songId      | INTEGER   | NOT NULL, FOREIGN KEY |
+| title       | STRING    | NOT NULL              | 
+| url         | STRING    | NOT NULL              |
+| created_at  | DATETIME  | NOT NULL              |
+| updated_at  | DATETIME  | NOT NULL              |
+
+* myStems.id references songs.myStemsId
