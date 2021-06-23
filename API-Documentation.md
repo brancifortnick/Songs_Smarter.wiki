@@ -14,7 +14,7 @@
   * Redirect to the Sign-Up Page
 
 ## Comments
- ### ```/api/songs/comments ```
+ ### ```/api/song/comments ```
 * GET
   * Retrieve all comment(s) on specific song.
 * POST
