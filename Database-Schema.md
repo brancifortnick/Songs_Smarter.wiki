@@ -29,7 +29,6 @@
 |-------------|-----------|-----------------------|
 | id          | INTEGER   | NOT NULL, PRIMARY KEY |
 | userId      | INTEGER   | NOT NULL, FOREIGN KEY |
-| myStemsId   | INTEGER   | NOT NULL              |
 | url         | STRING    | NOT NULL              |
 | title       | STRING    | NOT NULL              |
 | created_at  | DATETIME  | NOT NULL              |
