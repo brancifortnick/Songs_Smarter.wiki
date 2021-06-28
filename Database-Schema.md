@@ -10,7 +10,7 @@
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
 
-* users.id references comments.userId
+
 
 # comments
 | Column Name | Data Type | Details               |
@@ -22,7 +22,7 @@
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
 
-* comments.userId references songs.id
+
 
 # songs
 | Column Name | Data Type | Details               |
@@ -34,8 +34,7 @@
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
 
-* songs.userId references users.id
-* songs.id references comments.userId
+
 
 # My Stem
 | Column Name | Data Type | Details               |
@@ -47,4 +46,4 @@
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
 
-* myStems.id references songs.myStemsId
+
